@@ -11,6 +11,14 @@ Deskgram 2 的聊天活跃用户收集模块适合整理那些已经在 Telegram
 
 
 
+## 界面截图
+
+![来源群组](assets/screenshots/collect-wrote-users__chat-list__zh.png)
+
+![采集筛选条件](assets/screenshots/collect-wrote-users__filters__zh.png)
+
+![模块界面](assets/screenshots/collect-wrote-users__main__zh.png)
+
 ## 模块简介
 
 | 参数 | 内容 |
